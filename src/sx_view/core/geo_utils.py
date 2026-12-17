@@ -120,7 +120,7 @@ def raster_to_rgba_mercator(src, mode="rgb", cmap="viridis", vlim=None,
         src.crs, DST_CRS, src.width, src.height, *src.bounds)
     f = max(w, h) / max_px
     if f > 1:  # downsample to keep the HTML light
-        print(f'downsampling of raster, f = {f}').
+        print(f'downsampling of raster, f = {f}')
         transform, w, h = calculate_default_transform(
             src.crs, DST_CRS, src.width, src.height, *src.bounds,
             dst_width=int(round(w / f)), dst_height=int(round(h / f)))
